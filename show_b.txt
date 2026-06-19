@@ -1,0 +1,14 @@
+commit ea5d1d667d61e069a833c21bb7e6217afa2e7d15
+Author: Umayal <she.umayal@gmail.com>
+Date:   Fri Jun 19 10:03:31 2026 +0530
+
+    Update b.txt
+
+diff --git a/b.txt b/b.txt
+index 3e8cd21..76e386b 100644
+--- a/b.txt
++++ b/b.txt
+@@ -1,2 +1,3 @@
+ Hello from b.txt
+ Unstaged change
++Commit 2 change

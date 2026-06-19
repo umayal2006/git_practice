@@ -1,0 +1,13 @@
+commit b6f88560f0ae732d94e465cf1e2d0a25fe8b886c
+Author: Umayal <she.umayal@gmail.com>
+Date:   Fri Jun 19 10:03:43 2026 +0530
+
+    Update c.txt
+
+diff --git a/c.txt b/c.txt
+index 24f8df3..afc49df 100644
+--- a/c.txt
++++ b/c.txt
+@@ -1 +1,2 @@
+ Hello from c.txt
++Commit 3 change
