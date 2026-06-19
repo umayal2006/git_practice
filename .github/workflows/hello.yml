@@ -1,0 +1,21 @@
+name: Hello CI
+
+on:
+  push:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print Hello
+        run: echo "Hello from CI!"
+
+      - name: Print Date
+        run: date
+
+      - name: Print Commit Hash
+        run: echo $GITHUB_SHA
